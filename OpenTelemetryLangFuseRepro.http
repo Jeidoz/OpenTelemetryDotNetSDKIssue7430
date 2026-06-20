@@ -1,0 +1,16 @@
+@OpenTelemetryLangFuseRepro_HostAddress = http://localhost:5057
+
+POST {{OpenTelemetryLangFuseRepro_HostAddress}}/chat
+Accept: application/json
+Accept: application/json
+Content-Type: application/json
+
+{
+  "message": "How to throw error in F#? Short answer with code snippet only.",
+  "userId": "test-user",
+  "tags": [
+    "test",
+    "debug",
+    "dev"
+  ]
+}
